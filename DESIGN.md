@@ -9,7 +9,7 @@
 ## Couleurs
 - Texte : #1B1B1B (contraste 16,3:1 sur le fond)
 - Fond : #FFF8EE (crème chaleureux) ; encadrés en #FFFFFF
-- Accent (liens, boutons) : #1D4ED8 (bleu ; 6,3:1 sur le fond, texte blanc sur bouton 6,7:1)
+- Accent (liens, boutons) : #0B6E4F (vert atelier ; 5,9:1 sur le fond, texte blanc sur bouton 6,3:1)
 - Jamais de texte de la même couleur que son fond ; tout passe au moins 4,5:1 (WCAG AA).
 
 ## Typographie
@@ -19,9 +19,9 @@
 
 ## Composants
 - Boutons : fond accent, texte blanc, coins arrondis de 8 px, hauteur minimale 48 px (pouce)
-- Cartes : fond blanc, coins droits
+- Cartes : fond blanc, coins arrondis de 12 px, bordure beige fine
 - Liens : soulignés, couleur accent
-- Focus clavier : contour de 3 px #1D4ED8 décalé de 2 px, toujours visible
+- Focus clavier : contour de 3 px #0B6E4F décalé de 2 px, toujours visible
 - Horaires sous forme de liste courte, un jour par ligne
 
 ## Ton
