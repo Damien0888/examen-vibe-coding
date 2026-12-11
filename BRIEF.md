@@ -2,7 +2,7 @@
 
 ## Le client
 
-La Rustine, atelier vélo participatif et solidaire à Nantes (association fictive). Tous ses textes sont dans [`contenu.md`](contenu.md).
+La Rustine atelier vélo participatif et solidaire à Nantes (association fictive). Tous ses textes sont dans [`contenu.md`](contenu.md).
 
 ## Le problème
 
@@ -14,7 +14,7 @@ Le site actuel (`index.html`) a été fait il y a dix ans par un bénévole. L'a
 
 Refaire la page d'accueil pour **Inès** :
 
-> **Inès, 20 ans**, étudiante en première année, vient d'arriver à Nantes. Elle a acheté un vélo d'occasion 40 € qui déraille déjà. Petit budget. Elle n'y connaît rien en mécanique et les ateliers l'intimident un peu. Elle regarde le site **sur son téléphone, entre deux cours**.
+> **Inès, 20 ans**, étudiante en première année, vient d'arriver à Nantes. Elle a acheté un vélo d'occasion 40 € qui déraille déjà Petit budget. Elle n'y connaît rien en mécanique et les ateliers l'intimident un peu. Elle regarde le site **sur son téléphone, entre deux cours**.
 >
 > Ce qu'elle veut savoir : **est-ce ouvert ce soir ? combien ça coûte ? faut-il savoir réparer ? où est-ce ?**
 
