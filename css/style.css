@@ -1,72 +1,202 @@
-body {
-  background: #d9d9d9;
-  font-family: "Times New Roman", serif;
-  font-size: 13px;
-  color: #777777;
-}
-
-.page {
-  background: #eeeeee;
-  border: 3px double #999999;
-}
-
-.bandeau {
-  background: #ff6600;
-  padding: 20px;
-  text-align: center;
-}
-
-.gros-titre {
-  font-family: "Comic Sans MS", cursive;
-  font-size: 30px;
-  color: #ffcc00;
-}
-
-.sous-titre {
-  font-size: 11px;
-  color: #ffe0c0;
-  font-style: italic;
-}
-
-.colonne-gauche {
-  vertical-align: top;
-  background: #cccccc;
-  padding: 10px;
-}
-
-.menu-titre {
-  font-weight: bold;
-  text-decoration: underline;
-}
-
-.colonne-droite {
-  vertical-align: top;
-  padding: 10px 20px;
-  text-align: justify;
-}
-
-.titre {
+:root {
+  color-scheme: light;
+  font-family: "Atkinson Hyperlegible", system-ui, sans-serif;
+  color: #1b1b1b;
+  background: #fff8ee;
   font-size: 16px;
-  font-weight: bold;
-  color: #ff6600;
-  margin-top: 15px;
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
 }
 
-.petit {
-  font-size: 10px;
+* {
+  box-sizing: border-box;
 }
 
-a {
-  color: #999999;
+body {
+  min-width: 320px;
+  margin: 0;
+  background: #fff8ee;
+  color: #1b1b1b;
+  font-size: 1rem;
+}
+
+.container {
+  width: min(100% - 2rem, 70rem);
+  margin-inline: auto;
+}
+
+.site-header {
+  padding-block: 1.25rem;
+  border-bottom: 1px solid #d9d2c8;
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.introduction h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.15;
+}
+
+.introduction p {
+  margin: 0.25rem 0 0;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 1rem;
+  border: 2px solid #0b6e4f;
+  border-radius: 8px;
+  background: #0b6e4f;
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
   text-decoration: none;
 }
 
-a:focus {
-  outline: none;
+a {
+  color: #0b6e4f;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
-.pied {
-  font-size: 10px;
-  text-align: center;
-  padding: 5px;
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #0b6e4f;
+  outline-offset: 2px;
+}
+
+.button:focus-visible {
+  outline-color: #1b1b1b;
+}
+
+main {
+  padding-block: 1rem 2rem;
+}
+
+.priority-grid,
+.more-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  min-width: 0;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #d9d2c8;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+.card p {
+  margin: 0 0 0.75rem;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.schedule-list,
+.price-list,
+.contact-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.schedule-list {
+  display: grid;
+  gap: 0.5rem;
+  margin-block: 0.75rem;
+}
+
+.schedule-list li {
+  display: grid;
+  grid-template-columns: minmax(5rem, 0.55fr) minmax(0, 1.45fr);
+  gap: 0.5rem;
+  align-items: start;
+}
+
+.day {
+  font-weight: 700;
+}
+
+.closed-days {
+  margin-top: 0.75rem !important;
+}
+
+.first-visit {
+  padding: 0.75rem;
+  border-left: 4px solid #0b6e4f;
+  background: #fff8ee;
+}
+
+.price-list {
+  display: grid;
+  gap: 0.5rem;
+  margin-block: 0.75rem;
+}
+
+.reassurance {
+  border-left: 5px solid #0b6e4f;
+}
+
+address {
+  margin-bottom: 0.5rem;
+  font-style: normal;
+}
+
+.contact-list {
+  display: grid;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.more-grid {
+  gap: 0;
+}
+
+@media (min-width: 48rem) {
+  .header-content {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .priority-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .more-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a,
+  .button {
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+
+  .button:hover {
+    background: #084f39;
+    color: #fff;
+  }
 }
